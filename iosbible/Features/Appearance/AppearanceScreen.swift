@@ -1,16 +1,15 @@
 import SwiftUI
 
 /// Theme, font, text size and line spacing, with a live preview.
-struct AppearanceView: View {
+struct AppearanceScreen: View {
     @Environment(\.dismiss) private var dismiss
-    @AppStorage("reader.theme") private var theme = ReaderTheme.system
-    @AppStorage("reader.font") private var font = ReaderFont.newYork
-    @AppStorage("reader.textSize") private var textSize = 19.0
-    @AppStorage("reader.lineSpacing") private var lineSpacing = 0.35
+    let store: Store<AppearanceFeature>
 
-    private var style: ReaderStyle {
-        ReaderStyle(theme: theme, font: font, textSize: textSize, lineSpacing: lineSpacing)
-    }
+    private var settings: ReaderSettings { store.state.settings }
+    private var style: ReaderStyle { ReaderStyle(settings) }
+    private var theme: ReaderTheme { settings.theme }
+    private var textSize: Double { settings.textSize }
+    private var lineSpacing: Double { settings.lineSpacing }
 
     var body: some View {
         NavigationStack {
@@ -24,7 +23,7 @@ struct AppearanceView: View {
                     ScrollView(.horizontal, showsIndicators: false) {
                         HStack(spacing: 14) {
                             ForEach(ReaderTheme.allCases) { option in
-                                ThemeSwatch(theme: option, isSelected: option == theme) { theme = option }
+                                ThemeSwatch(theme: option, isSelected: option == theme) { store.send(.setTheme(option)) }
                             }
                         }
                         .padding(.vertical, 6)
@@ -32,7 +31,7 @@ struct AppearanceView: View {
                 }
 
                 Section("Font") {
-                    Picker("Font", selection: $font) {
+                    Picker("Font", selection: store.binding({ $0.settings.font }, send: AppearanceIntent.setFont)) {
                         ForEach(ReaderFont.allCases) { option in
                             Text(option.name)
                                 .font(option.font(size: 17))
@@ -48,7 +47,7 @@ struct AppearanceView: View {
                     }
                     HStack {
                         Image(systemName: "textformat.size.smaller").accessibilityHidden(true)
-                        Slider(value: $textSize, in: ReaderStyle.textSizeRange, step: 1)
+                        Slider(value: store.binding({ $0.settings.textSize }, send: AppearanceIntent.setTextSize), in: ReaderSettings.textSizeRange, step: 1)
                             .accessibilityLabel("Text size")
                         Image(systemName: "textformat.size.larger").accessibilityHidden(true)
                     }
@@ -57,14 +56,14 @@ struct AppearanceView: View {
                 }
 
                 Section("Line Spacing") {
-                    Picker("Line Spacing", selection: $lineSpacing) {
+                    Picker("Line Spacing", selection: store.binding({ $0.settings.lineSpacing }, send: AppearanceIntent.setLineSpacing)) {
                         Text("Compact").tag(0.1)
                         Text("Normal").tag(0.35)
                         Text("Relaxed").tag(0.6)
                         Text("Loose").tag(0.9)
                     }
                     .pickerStyle(.segmented)
-                    Slider(value: $lineSpacing, in: ReaderStyle.lineSpacingRange, step: 0.05)
+                    Slider(value: store.binding({ $0.settings.lineSpacing }, send: AppearanceIntent.setLineSpacing), in: ReaderSettings.lineSpacingRange, step: 0.05)
                         .accessibilityLabel("Line spacing")
                         .accessibilityValue("\(Int((1 + lineSpacing) * 100)) percent")
                 }

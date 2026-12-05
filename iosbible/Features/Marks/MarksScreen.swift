@@ -1,38 +1,39 @@
 import BibleKit
-import SwiftData
 import SwiftUI
 
 /// Lists bookmarks, highlights and notes; tapping one opens that verse.
-struct MarkersView: View {
-    @Environment(\.modelContext) private var context
+struct MarksScreen: View {
     @Environment(\.dismiss) private var dismiss
-    @Query(sort: \Marker.modifiedAt, order: .reverse) private var markers: [Marker]
-    @State private var kind: Marker.Kind = .bookmark
+    @State private var store: Store<MarksFeature>
     let bible: Bible
     let onOpen: (Ari) -> Void
 
+    init(store: Store<MarksFeature>, bible: Bible, onOpen: @escaping (Ari) -> Void) {
+        _store = State(initialValue: store)
+        self.bible = bible
+        self.onOpen = onOpen
+    }
+
     var body: some View {
+        let items = store.state.items
         NavigationStack {
             List {
-                ForEach(filtered) { marker in
-                    Button { onOpen(marker.verse) } label: {
-                        MarkerRow(marker: marker, bible: bible)
+                ForEach(items) { item in
+                    Button { onOpen(item.verse) } label: {
+                        MarkerRow(item: item, bible: bible)
                     }
                     .buttonStyle(.plain)
                 }
-                .onDelete { offsets in
-                    let store = MarkerStore(context: context)
-                    for i in offsets { store.delete(filtered[i]) }
-                }
+                .onDelete { offsets in store.send(.delete(offsets.map { items[$0] })) }
             }
             .overlay {
-                if filtered.isEmpty { emptyState }
+                if items.isEmpty { emptyState }
             }
             .safeAreaInset(edge: .top) {
-                Picker("Kind", selection: $kind) {
-                    Text("Bookmarks").tag(Marker.Kind.bookmark)
-                    Text("Highlights").tag(Marker.Kind.highlight)
-                    Text("Notes").tag(Marker.Kind.note)
+                Picker("Kind", selection: store.binding({ $0.kind }, send: MarksIntent.selectKind)) {
+                    Text("Bookmarks").tag(MarkerKind.bookmark)
+                    Text("Highlights").tag(MarkerKind.highlight)
+                    Text("Notes").tag(MarkerKind.note)
                 }
                 .pickerStyle(.segmented)
                 .padding(.horizontal)
@@ -45,13 +46,12 @@ struct MarkersView: View {
                     Button("Done") { dismiss() }
                 }
             }
+            .task { store.send(.start) }
         }
     }
 
-    private var filtered: [Marker] { markers.filter { $0.kind == kind } }
-
     @ViewBuilder private var emptyState: some View {
-        switch kind {
+        switch store.state.kind {
         case .bookmark:
             ContentUnavailableView("No Bookmarks", systemImage: "bookmark",
                                    description: Text("Tap a verse, then Bookmark."))
@@ -66,33 +66,33 @@ struct MarkersView: View {
 }
 
 private struct MarkerRow: View {
-    let marker: Marker
+    let item: MarkerItem
     let bible: Bible
 
     var body: some View {
         HStack(alignment: .top, spacing: 12) {
-            if marker.kind == .highlight {
+            if item.kind == .highlight {
                 RoundedRectangle(cornerRadius: 3)
-                    .fill(marker.highlightColor.swatch)
+                    .fill(item.color.swatch)
                     .frame(width: 6)
-                    .accessibilityLabel(Text(marker.highlightColor.name))
+                    .accessibilityLabel(Text(item.color.name))
             }
             VStack(alignment: .leading, spacing: 4) {
                 HStack {
-                    Text(bible.reference(marker.verse)).font(.headline)
+                    Text(bible.reference(item.verse)).font(.headline)
                     Spacer()
-                    Text(marker.modifiedAt, format: .dateTime.day().month(.abbreviated).year())
+                    Text(item.modifiedAt, format: .dateTime.day().month(.abbreviated).year())
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
-                if marker.kind == .note {
-                    Text(marker.text).lineLimit(3)
+                if item.kind == .note {
+                    Text(item.text).lineLimit(3)
                 }
-                if let verse = bible.verse(marker.verse) {
+                if let verse = bible.verse(item.verse) {
                     Text(VerseFormatter.plainText(verse))
                         .font(.subheadline)
                         .foregroundStyle(.secondary)
-                        .lineLimit(marker.kind == .note ? 1 : 3)
+                        .lineLimit(item.kind == .note ? 1 : 3)
                 }
             }
         }

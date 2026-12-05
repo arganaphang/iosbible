@@ -53,6 +53,14 @@ public struct VersionCatalog: Codable, Hashable, Sendable {
     /// Group order (as string) → section title, e.g. "5" → "Disarankan / Recommended".
     public let groupOrderDisplay: [String: String]?
 
+    public init(presets: [VersionPreset], localeDisplay: [String: String]? = nil, groupOrderDisplay: [String: String]? = nil) {
+        self.presets = presets
+        self.localeDisplay = localeDisplay
+        self.groupOrderDisplay = groupOrderDisplay
+    }
+
+    public static let empty = VersionCatalog(presets: [])
+
     enum CodingKeys: String, CodingKey {
         case presets
         case localeDisplay = "locale_display"

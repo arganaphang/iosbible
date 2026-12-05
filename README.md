@@ -50,19 +50,41 @@ xcodebuild -project iosbible.xcodeproj -scheme iosbible \
 
 ## Project layout
 
+The app uses MVI (Model–View–Intent). Each screen has a **State** struct, an **Intent** enum and a
+**Feature** whose `reduce(&state, intent)` returns the next state plus an optional **Effect**
+(I/O, observation, follow-up intents). A small `Store` holds the state for SwiftUI; views only read
+`store.state` and call `store.send(_:)`. Reducers get their services as injected closures, so they
+are unit-tested without the UI, network or disk.
+
 ```
-iosbible/                 SwiftUI app
-  ReaderView.swift        main screen, toolbar, sheets
-  ChapterView.swift       verse rendering and selection
-  ReaderModel.swift       open version, position, chapter loading
-  VersionsView.swift      version list and downloads
-  SelectionBar.swift      bookmark / highlight / note / copy / share actions
-  MarkersView.swift       My Marks list
-  AppearanceView.swift    theme, font, size and spacing settings
-  Marker.swift            SwiftData model for bookmarks, highlights and notes
-Packages/BibleKit/        reusable Swift package
-  Sources/BibleKit/         .yes file reader (no networking)
-  Sources/BibleKitCatalog/  version list, downloads, installed versions
+iosbible/
+  App/                      entry point; AppDependencies wires services into feature stores
+  Core/
+    MVI/                    Store, Feature, Effect, observation helper
+    Persistence/            Marker (SwiftData), MarkerRepository, SettingsRepository
+  DesignSystem/             themes, fonts, highlight colours, verse text styling
+  Features/
+    Reader/                 ReaderFeature (state/intents/reducer), ReaderScreen, Components/
+    Versions/               VersionsFeature, VersionsScreen
+    Marks/                  MarksFeature + NoteEditorFeature, their screens
+    Appearance/             AppearanceFeature, AppearanceScreen
+    Navigation/             BookChapterPicker (stateless)
+  Debug/                    DEBUG-only launch options
+iosbibleTests/              reducer, repository and Store tests (Swift Testing)
+Packages/BibleKit/          reusable Swift package
+  Sources/BibleKit/           .yes file reader (no networking)
+  Sources/BibleKitCatalog/    version list, downloads, installed versions
+```
+
+Adding a screen: create `Features/<Name>/<Name>Feature.swift` (state, intents, reducer, a
+`Dependencies` struct of closures), a `<Name>Screen.swift` that renders the state, a factory in
+`AppDependencies`, and tests in `iosbibleTests/Features/`.
+
+### App tests
+
+```sh
+xcodebuild test -project iosbible.xcodeproj -scheme iosbible \
+  -destination 'platform=iOS Simulator,name=iPhone 17 Pro'
 ```
 
 ## BibleKit

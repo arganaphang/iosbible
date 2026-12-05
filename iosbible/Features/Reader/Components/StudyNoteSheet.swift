@@ -2,7 +2,7 @@ import BibleKit
 import SwiftUI
 
 /// Shows a footnote or cross-reference. Cross-reference targets open in the reader.
-struct NoteSheet: View {
+struct StudyNoteSheet: View {
     let bible: Bible
     let note: NoteReference
     let style: ReaderStyle
