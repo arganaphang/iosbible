@@ -119,10 +119,11 @@ struct ReaderView: View {
             if let list = UserDefaults.standard.string(forKey: "debug.select") {
                 selection = Set(list.split(separator: ",").compactMap { Int($0) })
             }
-            // `-debug.show appearance|marks` opens that screen.
+            // `-debug.show appearance|marks|versions` opens that screen.
             switch UserDefaults.standard.string(forKey: "debug.show") {
             case "appearance": showingAppearance = true
             case "marks": showingMarkers = true
+            case "versions": showingVersions = true
             default: break
             }
             if UserDefaults.standard.bool(forKey: "debug.seedMarks"), markers.isEmpty {
