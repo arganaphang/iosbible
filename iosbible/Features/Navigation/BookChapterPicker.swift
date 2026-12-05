@@ -65,9 +65,9 @@ struct BookChapterPicker: View {
                 || ($0.abbreviation?.localizedCaseInsensitiveContains(query) ?? false)
         }
         let groups: [(String, (Book) -> Bool)] = [
-            ("Old Testament", { $0.id < 39 }),
-            ("New Testament", { (39 ... 65).contains($0.id) }),
-            ("Other Books", { $0.id > 65 }),
+            (String(localized: "Old Testament"), { $0.id < 39 }),
+            (String(localized: "New Testament"), { (39 ... 65).contains($0.id) }),
+            (String(localized: "Other Books"), { $0.id > 65 }),
         ]
         return groups.compactMap { title, include in
             let list = books.filter(include)

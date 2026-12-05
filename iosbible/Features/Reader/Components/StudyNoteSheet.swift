@@ -24,7 +24,9 @@ struct StudyNoteSheet: View {
                             previews(formatted)
                         }
                     } else {
-                        Text(note.kind == .footnote ? "This footnote is missing from the version file." : "This cross-reference is missing from the version file.")
+                        Text(note.kind == .footnote
+                             ? String(localized: "This footnote is missing from the version file.")
+                             : String(localized: "This cross-reference is missing from the version file."))
                             .foregroundStyle(style.theme.secondaryText)
                     }
                 }
@@ -43,7 +45,7 @@ struct StudyNoteSheet: View {
     }
 
     private var title: String {
-        let kind = note.kind == .footnote ? "Footnote" : "Cross-references"
+        let kind = note.kind == .footnote ? String(localized: "Footnote") : String(localized: "Cross-references")
         return "\(kind) · \(bible.reference(note.verse))"
     }
 

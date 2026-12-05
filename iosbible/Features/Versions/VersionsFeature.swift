@@ -89,7 +89,7 @@ struct VersionsFeature: Feature {
                     try await deps.refreshCatalog()
                     send(.refreshFinished(error: nil))
                 } catch {
-                    send(.refreshFinished(error: "Couldn’t update the version list: \(error.localizedDescription)"))
+                    send(.refreshFinished(error: String(localized: "Couldn’t update the version list: \(error.localizedDescription)")))
                 }
             }
 

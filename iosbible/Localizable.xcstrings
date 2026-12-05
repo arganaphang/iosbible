@@ -1,0 +1,1143 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "": {
+      "shouldTranslate": false
+    },
+    "%@ %@": {
+      "shouldTranslate": false
+    },
+    "%@%@": {
+      "shouldTranslate": false
+    },
+    "%lld": {
+      "shouldTranslate": false
+    },
+    "%lld chapters": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chapter"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld chapters"
+                }
+              }
+            }
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pasal"
+          }
+        }
+      }
+    },
+    "%lld percent": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld persen"
+          }
+        }
+      }
+    },
+    "%lld pt": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld pt"
+          }
+        }
+      }
+    },
+    "Aa": {
+      "shouldTranslate": false
+    },
+    "Already on this device.": {
+      "extractionState": "stale",
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sudah ada di perangkat ini."
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tampilan"
+          }
+        }
+      }
+    },
+    "Automatic": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otomatis"
+          }
+        }
+      }
+    },
+    "Bible version": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi Alkitab"
+          }
+        }
+      }
+    },
+    "Blue": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Biru"
+          }
+        }
+      }
+    },
+    "Book": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kitab"
+          }
+        }
+      }
+    },
+    "Bookmark": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tandai"
+          }
+        }
+      }
+    },
+    "Bookmarked": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ditandai"
+          }
+        }
+      }
+    },
+    "Bookmarks": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penanda"
+          }
+        }
+      }
+    },
+    "Books": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kitab"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batal"
+          }
+        }
+      }
+    },
+    "Cancel download": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batalkan unduhan"
+          }
+        }
+      }
+    },
+    "Chapter %lld": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasal %lld"
+          }
+        }
+      }
+    },
+    "Choose Another Version": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih Versi Lain"
+          }
+        }
+      }
+    },
+    "Clear Selection": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus Pilihan"
+          }
+        }
+      }
+    },
+    "Compact": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rapat"
+          }
+        }
+      }
+    },
+    "Copy": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salin"
+          }
+        }
+      }
+    },
+    "Could not open %@: %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak dapat membuka %1$@: %2$@"
+          }
+        }
+      }
+    },
+    "Couldn’t Download %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gagal Mengunduh %@"
+          }
+        }
+      }
+    },
+    "Couldn’t update the version list: %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Daftar versi tidak dapat diperbarui: %@"
+          }
+        }
+      }
+    },
+    "Cross-references": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Referensi Silang"
+          }
+        }
+      }
+    },
+    "Current version": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi saat ini"
+          }
+        }
+      }
+    },
+    "Dark": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelap"
+          }
+        }
+      }
+    },
+    "Debug builds only. Names come from the downloaded file.": {
+      "extractionState": "stale",
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hanya di build debug. Nama diambil dari berkas yang diunduh."
+          }
+        }
+      }
+    },
+    "Delete Note": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus Catatan"
+          }
+        }
+      }
+    },
+    "Developer": {
+      "extractionState": "stale",
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengembang"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selesai"
+          }
+        }
+      }
+    },
+    "Download %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh %@"
+          }
+        }
+      }
+    },
+    "Download a version to start reading. It stays on this device, so you can read offline.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh satu versi untuk mulai membaca. Versi itu tersimpan di perangkat ini, jadi Anda bisa membaca tanpa internet."
+          }
+        }
+      }
+    },
+    "Downloading %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mengunduh %@"
+          }
+        }
+      }
+    },
+    "Dusk": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senja"
+          }
+        }
+      }
+    },
+    "Font": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Font"
+          }
+        }
+      }
+    },
+    "Footnote": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catatan Kaki"
+          }
+        }
+      }
+    },
+    "Get": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unduh"
+          }
+        }
+      }
+    },
+    "Go to book and chapter": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buka kitab dan pasal"
+          }
+        }
+      }
+    },
+    "Gray": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abu-abu"
+          }
+        }
+      }
+    },
+    "Green": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hijau"
+          }
+        }
+      }
+    },
+    "Has note": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ada catatan"
+          }
+        }
+      }
+    },
+    "Highlight %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sorot %@"
+          }
+        }
+      }
+    },
+    "Highlighted": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Disorot"
+          }
+        }
+      }
+    },
+    "Highlights": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sorotan"
+          }
+        }
+      }
+    },
+    "I am the light of the world; ": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Akulah terang dunia; "
+          }
+        }
+      }
+    },
+    "In the beginning God created the heavens and the earth. ": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pada mulanya Allah menciptakan langit dan bumi. "
+          }
+        }
+      }
+    },
+    "Instagram Story": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Story Instagram"
+          }
+        }
+      }
+    },
+    "Instagram isn’t installed. Use Share Image instead.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instagram belum terpasang. Gunakan Bagikan Gambar."
+          }
+        }
+      }
+    },
+    "Installing": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memasang"
+          }
+        }
+      }
+    },
+    "Kind": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jenis"
+          }
+        }
+      }
+    },
+    "Light": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terang"
+          }
+        }
+      }
+    },
+    "Line Spacing": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jarak Baris"
+          }
+        }
+      }
+    },
+    "Line spacing": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jarak baris"
+          }
+        }
+      }
+    },
+    "Loose": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Longgar"
+          }
+        }
+      }
+    },
+    "My Marks": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanda Saya"
+          }
+        }
+      }
+    },
+    "Name or language": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nama atau bahasa"
+          }
+        }
+      }
+    },
+    "New Testament": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perjanjian Baru"
+          }
+        }
+      }
+    },
+    "Next Chapter": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasal Berikutnya"
+          }
+        }
+      }
+    },
+    "Night": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Malam"
+          }
+        }
+      }
+    },
+    "No Bible Yet": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum Ada Alkitab"
+          }
+        }
+      }
+    },
+    "No Bookmarks": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum Ada Penanda"
+          }
+        }
+      }
+    },
+    "No Highlights": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum Ada Sorotan"
+          }
+        }
+      }
+    },
+    "No Notes": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Belum Ada Catatan"
+          }
+        }
+      }
+    },
+    "None": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tidak ada"
+          }
+        }
+      }
+    },
+    "Normal": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        }
+      }
+    },
+    "Note": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catatan"
+          }
+        }
+      }
+    },
+    "Notes": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catatan"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Old Testament": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perjanjian Lama"
+          }
+        }
+      }
+    },
+    "On This Device": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Di Perangkat Ini"
+          }
+        }
+      }
+    },
+    "Orange": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oranye"
+          }
+        }
+      }
+    },
+    "Other Books": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kitab Lain"
+          }
+        }
+      }
+    },
+    "Paper": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kertas"
+          }
+        }
+      }
+    },
+    "Pink": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merah Muda"
+          }
+        }
+      }
+    },
+    "Preparing %@": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menyiapkan %@"
+          }
+        }
+      }
+    },
+    "Preview": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pratinjau"
+          }
+        }
+      }
+    },
+    "Previous Chapter": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pasal Sebelumnya"
+          }
+        }
+      }
+    },
+    "Relaxed": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lega"
+          }
+        }
+      }
+    },
+    "Remove highlight": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus sorotan"
+          }
+        }
+      }
+    },
+    "Retry": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coba Lagi"
+          }
+        }
+      }
+    },
+    "Sage": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sage"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simpan"
+          }
+        }
+      }
+    },
+    "Selected": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dipilih"
+          }
+        }
+      }
+    },
+    "Selects the verse for bookmarking, highlighting or notes": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memilih ayat untuk ditandai, disorot, atau diberi catatan"
+          }
+        }
+      }
+    },
+    "Sepia": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sepia"
+          }
+        }
+      }
+    },
+    "Share": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagikan"
+          }
+        }
+      }
+    },
+    "Share Image": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagikan Gambar"
+          }
+        }
+      }
+    },
+    "Share Text": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bagikan Teks"
+          }
+        }
+      }
+    },
+    "Showing the list saved on this device. Pull down to try again.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menampilkan daftar yang tersimpan di perangkat ini. Tarik ke bawah untuk mencoba lagi."
+          }
+        }
+      }
+    },
+    "Something went wrong": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terjadi kesalahan"
+          }
+        }
+      }
+    },
+    "Starting": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Memulai"
+          }
+        }
+      }
+    },
+    "Tap a verse, then Bookmark.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketuk ayat, lalu Tandai."
+          }
+        }
+      }
+    },
+    "Tap a verse, then Note.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketuk ayat, lalu Catatan."
+          }
+        }
+      }
+    },
+    "Tap a verse, then pick a colour.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ketuk ayat, lalu pilih warna."
+          }
+        }
+      }
+    },
+    "Text Size": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukuran Teks"
+          }
+        }
+      }
+    },
+    "Text size": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukuran teks"
+          }
+        }
+      }
+    },
+    "The Creation": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Penciptaan"
+          }
+        }
+      }
+    },
+    "Theme": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tema"
+          }
+        }
+      }
+    },
+    "This cross-reference is missing from the version file.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Referensi silang ini tidak ada di berkas versi."
+          }
+        }
+      }
+    },
+    "This footnote is missing from the version file.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Catatan kaki ini tidak ada di berkas versi."
+          }
+        }
+      }
+    },
+    "This happens once. After that you can read offline.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ini hanya sekali. Setelah itu Anda bisa membaca tanpa internet."
+          }
+        }
+      }
+    },
+    "To post as a story, tap Share Image, choose Instagram, then Story.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Untuk membuat story, ketuk Bagikan Gambar, pilih Instagram, lalu Story."
+          }
+        }
+      }
+    },
+    "Try Again": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coba Lagi"
+          }
+        }
+      }
+    },
+    "Unbookmark": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus Tanda"
+          }
+        }
+      }
+    },
+    "Update": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perbarui"
+          }
+        }
+      }
+    },
+    "Version code, e.g. en-kjv": {
+      "extractionState": "stale",
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kode versi, mis. en-kjv"
+          }
+        }
+      }
+    },
+    "Versions": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versi"
+          }
+        }
+      }
+    },
+    "Yellow": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kuning"
+          }
+        }
+      }
+    },
+    "You can also pinch the text while reading.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anda juga bisa mencubit teks untuk mengubah ukurannya saat membaca."
+          }
+        }
+      }
+    },
+    "whoever follows me will never walk in darkness.": {
+      "localizations": {
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "barangsiapa mengikut Aku, ia tidak akan berjalan dalam kegelapan."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

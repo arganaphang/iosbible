@@ -97,6 +97,18 @@ final class AppDependencies {
         )))
     }
 
+    func makeShareCardStore(content: ShareCardContent) -> Store<ShareCardFeature> {
+        let settings = self.settings
+        return Store(initialState: ShareCardState(content: content), feature: ShareCardFeature(dependencies: .init(
+            loadStyle: { settings.shareCardStyle },
+            saveStyle: settings.saveShareCardStyle,
+            shareToInstagram: { png in
+                guard let appID = AppConfiguration.facebookAppID else { return false }
+                return await InstagramStories.share(png: png, facebookAppID: appID)
+            }
+        )))
+    }
+
     func makeNoteEditorStore(ari: Ari) -> Store<NoteEditorFeature> {
         let markers = self.markers
         return Store(initialState: NoteEditorState(ari: ari), feature: NoteEditorFeature(dependencies: .init(

@@ -68,10 +68,10 @@ struct VerseView: View {
 
     private var accessibilityMarks: String {
         var parts: [String] = []
-        if highlight != nil { parts.append("Highlighted") }
-        if isBookmarked { parts.append("Bookmarked") }
-        if hasNote { parts.append("Has note") }
-        if isSelected { parts.append("Selected") }
+        if highlight != nil { parts.append(String(localized: "Highlighted")) }
+        if isBookmarked { parts.append(String(localized: "Bookmarked")) }
+        if hasNote { parts.append(String(localized: "Has note")) }
+        if isSelected { parts.append(String(localized: "Selected")) }
         return parts.joined(separator: ", ")
     }
 

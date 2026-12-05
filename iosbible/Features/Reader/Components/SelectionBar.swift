@@ -4,7 +4,6 @@ import SwiftUI
 /// Actions for the selected verses: highlight, copy, share, bookmark, note.
 struct SelectionBar: View {
     let reference: String
-    let shareText: String
     let selection: [Int]
     let marks: ChapterMarks
     let send: (ReaderIntent) -> Void
@@ -53,8 +52,7 @@ struct SelectionBar: View {
 
             HStack(spacing: 0) {
                 action("Copy", "doc.on.doc") { send(.copySelection) }
-                ShareLink(item: shareText) { actionLabel("Share", "square.and.arrow.up") }
-                    .frame(maxWidth: .infinity)
+                action("Share", "square.and.arrow.up") { send(.shareSelection) }
                 let bookmarked = selection.allSatisfy { marks.bookmarks.contains($0) }
                 action(bookmarked ? "Unbookmark" : "Bookmark", bookmarked ? "bookmark.slash" : "bookmark") {
                     send(.toggleBookmark)

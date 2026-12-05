@@ -8,7 +8,7 @@ import Foundation
 /// - `-debug.download <preset>`: download a version.
 /// - `-debug.select 5,6`: select verses in the current chapter.
 /// - `-debug.seedMarks YES`: add sample marks to Genesis 1.
-/// - `-debug.show appearance|marks|versions`: open that screen.
+/// - `-debug.show appearance|marks|versions|share`: open that screen (`share` needs `-debug.select`).
 enum DebugLaunchOptions {
     static func apply(to app: AppDependencies) {
         let defaults = UserDefaults.standard
@@ -34,6 +34,7 @@ enum DebugLaunchOptions {
         case "appearance": reader.send(.present(.appearance))
         case "marks": reader.send(.present(.marks))
         case "versions": reader.send(.present(.versions))
+        case "share": reader.send(.shareSelection)
         default: break
         }
     }

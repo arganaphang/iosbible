@@ -11,6 +11,16 @@
 		3A8521BE30C4190A0000907C /* BibleKitCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 3A8521BC30C4190A0000907C /* BibleKitCatalog */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		3A8521C730C4200000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3A8521A230C4135B0000907C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3A8521A930C4135C0000907C;
+			remoteInfo = iosbible;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		3A8521AA30C4135C0000907C /* iosbible.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iosbible.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3A8521C130C4200000000001 /* iosbibleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iosbibleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -142,6 +152,7 @@
 			knownRegions = (
 				en,
 				Base,
+				id,
 			);
 			mainGroup = 3A8521A130C4135B0000907C;
 			minimizedProjectReferenceProxies = 1;
@@ -192,16 +203,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
-
-/* Begin PBXContainerItemProxy section */
-		3A8521C730C4200000000001 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 3A8521A230C4135B0000907C /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 3A8521A930C4135C0000907C;
-			remoteInfo = iosbible;
-		};
-/* End PBXContainerItemProxy section */
 
 /* Begin PBXTargetDependency section */
 		3A8521C630C4200000000001 /* PBXTargetDependency */ = {
@@ -338,8 +339,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S7KC4HP723;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves verse images you choose to save to your photo library.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -369,8 +372,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = S7KC4HP723;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves verse images you choose to save to your photo library.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

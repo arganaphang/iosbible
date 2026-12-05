@@ -80,7 +80,7 @@ struct AppearanceScreen: View {
 
     private var preview: some View {
         VStack(alignment: .leading, spacing: 10) {
-            Text("Allah menciptakan langit dan bumi")
+            Text("The Creation")
                 .font(style.bodyFont(scale: 0.95, weight: .bold))
                 .frame(maxWidth: .infinity)
             Text(previewVerse)
@@ -96,15 +96,16 @@ struct AppearanceScreen: View {
         .accessibilityLabel("Preview")
     }
 
+    /// Sample text in the app’s language: Genesis 1:1 with a red-letter phrase from John 8:12.
     private var previewVerse: AttributedString {
         var n = AttributedString("1\u{2009}")
         n.font = .system(size: textSize * 0.6, weight: .semibold)
         n.baselineOffset = textSize * 0.35
         n.foregroundColor = style.theme.secondaryText
-        var red = AttributedString("Akulah terang dunia; ")
+        var red = AttributedString(localized: "I am the light of the world; ")
         red.foregroundColor = style.theme.redLetter
-        return n + AttributedString("Pada mulanya Allah menciptakan langit dan bumi. ") + red
-            + AttributedString("barangsiapa mengikut Aku, ia tidak akan berjalan dalam kegelapan.")
+        return n + AttributedString(localized: "In the beginning God created the heavens and the earth. ") + red
+            + AttributedString(localized: "whoever follows me will never walk in darkness.")
     }
 }
 

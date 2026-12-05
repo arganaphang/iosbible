@@ -29,6 +29,16 @@ struct SettingsRepository {
         static let lineSpacing = "reader.lineSpacing"
         static let preset = "reader.preset"
         static let ari = "reader.ari"
+        static let shareCardStyle = "share.cardStyle"
+    }
+
+    /// The last style picked for share images.
+    var shareCardStyle: ShareCardStyle? {
+        defaults.string(forKey: Key.shareCardStyle).flatMap(ShareCardStyle.init(rawValue:))
+    }
+
+    func saveShareCardStyle(_ style: ShareCardStyle) {
+        defaults.set(style.rawValue, forKey: Key.shareCardStyle)
     }
 
     func loadSettings() -> ReaderSettings {

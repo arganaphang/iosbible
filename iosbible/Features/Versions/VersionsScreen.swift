@@ -189,7 +189,7 @@ struct DownloadControl: View {
             }
             .buttonStyle(.plain)
             .accessibilityLabel("Cancel download")
-            .accessibilityValue(progress.map { "\(Int($0 * 100)) percent" } ?? "Starting")
+            .accessibilityValue(progress.map { String(localized: "\(Int($0 * 100)) percent") } ?? String(localized: "Starting"))
         case .installing:
             ProgressView()
                 .frame(width: 28, height: 28)

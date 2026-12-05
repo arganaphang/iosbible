@@ -63,6 +63,18 @@ struct ReaderState {
         }.joined(separator: " ")
         return "\(body)\n— \(selectionReference) (\(version?.displayShortName ?? ""))"
     }
+
+    /// The selected verses for sharing as an image or text.
+    var selectionCard: ShareCardContent? {
+        guard let chapter, !selection.isEmpty else { return nil }
+        let verses = selectedVerses.filter { $0 <= chapter.verses.count }.map {
+            ShareCardContent.Verse(
+                number: $0,
+                text: VerseFormatter.plainText(chapter.verses[$0 - 1]).trimmingCharacters(in: .whitespaces)
+            )
+        }
+        return ShareCardContent(verses: verses, reference: selectionReference, versionName: version?.displayShortName ?? "")
+    }
 }
 
 /// Sheets the reader can show; one at a time.
@@ -75,6 +87,8 @@ enum ReaderDestination: Identifiable, Equatable {
     case studyNote(NoteReference)
     /// The user's own note on a verse.
     case noteEditor(Ari)
+    /// Share the selected verses as a story image or as text.
+    case shareCard(ShareCardContent)
 
     var id: String {
         switch self {
@@ -84,6 +98,7 @@ enum ReaderDestination: Identifiable, Equatable {
         case .appearance: "appearance"
         case .studyNote(let note): "studyNote-\(note.id)"
         case .noteEditor(let ari): "noteEditor-\(ari.rawValue)"
+        case .shareCard(let content): "shareCard-\(content.reference)"
         }
     }
 }
@@ -125,6 +140,7 @@ enum ReaderIntent {
     case highlight(HighlightColor?)
     case copySelection
     case editNoteForSelection
+    case shareSelection
 
     case present(ReaderDestination)
     case dismiss
@@ -255,6 +271,11 @@ struct ReaderFeature: Feature {
             state.destination = .noteEditor(ari)
             return .none
 
+        case .shareSelection:
+            guard let card = state.selectionCard else { return .none }
+            state.destination = .shareCard(card)
+            return .none
+
         case .present(let destination):
             state.destination = destination
             return .none
@@ -288,7 +309,7 @@ struct ReaderFeature: Feature {
             state.version = version
             load(state.position, in: &state)
         } catch {
-            state.errorMessage = "Could not open \(version.longName): \(error.localizedDescription)"
+            state.errorMessage = String(localized: "Could not open \(version.longName): \(error.localizedDescription)")
         }
     }
 

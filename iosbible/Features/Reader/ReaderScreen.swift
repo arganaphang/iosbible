@@ -69,7 +69,6 @@ struct ReaderScreen: View {
         if !state.selection.isEmpty {
             SelectionBar(
                 reference: state.selectionReference,
-                shareText: state.selectionText,
                 selection: state.selectedVerses,
                 marks: state.marks,
                 send: reader.send
@@ -92,9 +91,9 @@ struct ReaderScreen: View {
             }
         }
         ToolbarItem(placement: .topBarTrailing) {
-            Button(state.version?.displayShortName ?? "Versions") { reader.send(.present(.versions)) }
+            Button(state.version?.displayShortName ?? String(localized: "Versions")) { reader.send(.present(.versions)) }
                 .accessibilityLabel("Bible version")
-                .accessibilityValue(state.version?.longName ?? "None")
+                .accessibilityValue(state.version?.longName ?? String(localized: "None"))
         }
         if state.bible != nil {
             ToolbarItemGroup(placement: .bottomBar) {
@@ -144,6 +143,11 @@ struct ReaderScreen: View {
                 StudyNoteSheet(bible: bible, note: note, style: style) { reader.send(.go($0)) }
                     .presentationDetents([.medium, .large])
             }
+        case .shareCard(let content):
+            ShareCardScreen(
+                store: dependencies.makeShareCardStore(content: content),
+                instagramAvailable: AppConfiguration.facebookAppID != nil
+            )
         case .noteEditor(let ari):
             if let bible = state.bible {
                 NoteEditorScreen(
