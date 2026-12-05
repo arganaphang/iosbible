@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3A8521BD30C4190A0000907C /* BibleKit in Frameworks */ = {isa = PBXBuildFile; productRef = 3A8521BB30C4190A0000907C /* BibleKit */; };
+		3A8521BE30C4190A0000907C /* BibleKitCatalog in Frameworks */ = {isa = PBXBuildFile; productRef = 3A8521BC30C4190A0000907C /* BibleKitCatalog */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		3A8521AA30C4135C0000907C /* iosbible.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iosbible.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3A8521BD30C4190A0000907C /* BibleKit in Frameworks */,
+				3A8521BE30C4190A0000907C /* BibleKitCatalog in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +72,8 @@
 			);
 			name = iosbible;
 			packageProductDependencies = (
+				3A8521BB30C4190A0000907C /* BibleKit */,
+				3A8521BC30C4190A0000907C /* BibleKitCatalog */,
 			);
 			productName = iosbible;
 			productReference = 3A8521AA30C4135C0000907C /* iosbible.app */;
@@ -94,6 +103,9 @@
 			);
 			mainGroup = 3A8521A130C4135B0000907C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3A8521BA30C418400000907C /* XCLocalSwiftPackageReference "Packages/BibleKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3A8521AB30C4135C0000907C /* Products */;
 			projectDirPath = "";
@@ -328,6 +340,24 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3A8521BA30C418400000907C /* XCLocalSwiftPackageReference "Packages/BibleKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/BibleKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3A8521BB30C4190A0000907C /* BibleKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BibleKit;
+		};
+		3A8521BC30C4190A0000907C /* BibleKitCatalog */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BibleKitCatalog;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3A8521A230C4135B0000907C /* Project object */;
 }

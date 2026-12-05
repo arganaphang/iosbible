@@ -1,32 +1,15 @@
-//
-//  iosbibleApp.swift
-//  iosbible
-//
-//  Created by arga on 05/12/26.
-//
-
-import SwiftUI
 import SwiftData
+import SwiftUI
 
 @main
 struct iosbibleApp: App {
-    var sharedModelContainer: ModelContainer = {
-        let schema = Schema([
-            Item.self,
-        ])
-        let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
-
-        do {
-            return try ModelContainer(for: schema, configurations: [modelConfiguration])
-        } catch {
-            fatalError("Could not create ModelContainer: \(error)")
-        }
-    }()
+    @State private var model = ReaderModel()
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ReaderView()
+                .environment(model)
         }
-        .modelContainer(sharedModelContainer)
+        .modelContainer(for: Marker.self)
     }
 }

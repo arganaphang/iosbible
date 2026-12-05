@@ -1,0 +1,11 @@
+.DS_Store
+
+# Xcode per-user state and build output
+xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
